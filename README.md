@@ -4,13 +4,12 @@
 
 Cyferrex is a cybersecurity newsletter project sharing curated cyber threat intelligence, security news, vulnerability updates, incident insights, and practical infosec learning resources.
 
-## What this project aims to deliver
+## Newsletter archive
 
-- Weekly cybersecurity newsletter issues
-- Curated threat and vulnerability updates with source links
-- Markdown archive of every published issue
-- LinkedIn-ready summaries for community sharing
-- Clear, responsible, educational security coverage
+- [Issue #001 — January 1, 2027 (DRAFT; research snapshot Dec. 13, 2026)](newsletters/2027/issue-001-2027-01-01.md)
+- [LinkedIn companion post — Issue #001 (draft)](linkedin/issue-001-2027-01-01.md)
+
+Issues are stored under `newsletters/YYYY/` with sequential issue numbers and publication dates.
 
 ## Repository structure
 
@@ -18,31 +17,30 @@ Cyferrex is a cybersecurity newsletter project sharing curated cyber threat inte
 cyferrex/
 ├── README.md
 ├── newsletters/
-│   └── 2026/
+│   ├── 2026/
+│   └── 2027/
+│       └── issue-001-2027-01-01.md
 ├── templates/
 │   └── newsletter-template.md
 ├── linkedin/
-│   └── post-template.md
+│   ├── post-template.md
+│   └── issue-001-2027-01-01.md
 └── .gitignore
 ```
 
-## Newsletter archive
-
-Issues will be added under `newsletters/YYYY/` with sequential issue numbers and publication dates.
-
 ## Publishing workflow
 
-1. Research stories from trustworthy sources.
-2. Verify details and include links to original reporting/advisories.
-3. Draft and review the issue.
-4. Archive the Markdown issue here.
-5. Prepare a LinkedIn post and publish through an authorized LinkedIn account.
+1. Research significant cybersecurity stories from trustworthy sources, prioritizing primary advisories.
+2. Verify facts, affected products, exploitation status, and mitigations; include source links.
+3. Draft and review the newsletter issue.
+4. Archive the Markdown issue and update this index.
+5. Prepare the LinkedIn companion and publish only through an authorized LinkedIn connection.
 
-> LinkedIn publication is not automated yet. Any future automation must use authorized LinkedIn API access and comply with platform policies.
+> LinkedIn auto-publishing is not currently connected. The post draft is archived here; it has not been published.
 
 ## Disclaimer
 
-Content is for awareness and educational purposes. Summaries should link to original sources; avoid sharing exploit instructions or unverified claims.
+Content is for awareness and educational purposes. Summaries link to original sources; avoid sharing exploit instructions or unverified claims. Drafts based on an earlier research snapshot must be refreshed before publication.
 
 ## Brand
 
